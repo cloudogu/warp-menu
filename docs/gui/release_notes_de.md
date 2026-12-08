@@ -21,7 +21,7 @@ Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https
 * Das Warp-Menü wurde hinsichtlich der Barrierefreiheit verbessert.
 * Das Warp-Menü nutzt nun das neue Cloudogu EcoSystem Design.
 * Whitelabeling: Das Logo im Warp-Menü kann durch ein eigenes Logo ersetzt werden und die Farben können angepasst 
-  werden. Dazu kann das [Whitelabeling Dogu](https://docs.cloudogu.com/de/ecosystem/user-manual/dogus/whitelabeling) 
+  werden. Dazu kann das [Whitelabeling Dogu](https://docs.cloudogu.com/de/ecosystem/user-manual/dogus/whitelabeling/v/latest/configuration) 
   verwendet werden.
 
 ## Release 1.7.3
